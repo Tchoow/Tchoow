@@ -33,16 +33,16 @@
 <text x="24" y="122" class="sg up" font-size="48" font-weight="700" letter-spacing="-2" fill="#ECF2EE" style="animation-delay:.08s">16,434</text>
 <text x="26" y="148" class="mono up" font-size="14" fill="#8A9792" style="animation-delay:.14s">contributions</text>
 <g transform="translate(-8 -4)">
-<path d="M222.0 120.1L227.2 117.6L232.4 122.5L237.6 99.9L242.8 104.8L248.0 114.7L253.2 107.4L258.4 102.3L263.6 105.2L268.8 119.2L274.0 104.0L279.2 105.3L284.4 89.4L289.6 101.1L294.8 106.5L300.0 118.8L305.2 111.7L310.4 113.1L315.6 95.3L320.8 76.0L326.0 89.8L331.2 86.1L336.4 101.9L341.6 111.9L346.8 110.8L352.0 131.9L352 132L222 132Z" fill="url(#spark)" class="fade" style="animation-delay:.9s"/>
-<path d="M222.0 120.1L227.2 117.6L232.4 122.5L237.6 99.9L242.8 104.8L248.0 114.7L253.2 107.4L258.4 102.3L263.6 105.2L268.8 119.2L274.0 104.0L279.2 105.3L284.4 89.4L289.6 101.1L294.8 106.5L300.0 118.8L305.2 111.7L310.4 113.1L315.6 95.3L320.8 76.0L326.0 89.8L331.2 86.1L336.4 101.9L341.6 111.9L346.8 110.8L352.0 131.9" stroke="#3EE07F" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" class="draw"/>
-<circle cx="352" cy="131.9494584837545" r="4" fill="#3EE07F" class="fade" style="animation-delay:1.7s"/>
+<path d="M222.0 120.1L227.2 117.6L232.4 122.5L237.6 99.9L242.8 104.8L248.0 114.7L253.2 107.4L258.4 102.3L263.6 105.2L268.8 119.2L274.0 104.0L279.2 105.3L284.4 89.4L289.6 101.1L294.8 106.5L300.0 118.8L305.2 111.7L310.4 113.1L315.6 95.3L320.8 76.0L326.0 89.8L331.2 86.1L336.4 101.9L341.6 111.9L346.8 110.1L352.0 128.9L352 132L222 132Z" fill="url(#spark)" class="fade" style="animation-delay:.9s"/>
+<path d="M222.0 120.1L227.2 117.6L232.4 122.5L237.6 99.9L242.8 104.8L248.0 114.7L253.2 107.4L258.4 102.3L263.6 105.2L268.8 119.2L274.0 104.0L279.2 105.3L284.4 89.4L289.6 101.1L294.8 106.5L300.0 118.8L305.2 111.7L310.4 113.1L315.6 95.3L320.8 76.0L326.0 89.8L331.2 86.1L336.4 101.9L341.6 111.9L346.8 110.1L352.0 128.9" stroke="#3EE07F" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" class="draw"/>
+<circle cx="352" cy="128.8664259927798" r="4" fill="#3EE07F" class="fade" style="animation-delay:1.7s"/>
 <text x="352" y="152" text-anchor="end" class="mono" font-size="11" fill="#56625E">last 26 weeks</text>
 </g>
 <path d="M24 178H360" stroke="#1E2624"/>
 <g class="up" style="animation-delay:0.25s">
 <text x="24" y="222" class="sg" font-size="23" font-weight="700" fill="#ECF2EE">22</text>
 <text x="25" y="244" class="mono" font-size="13" fill="#8A9792">stars</text></g><g class="up" style="animation-delay:0.32s">
-<text x="110" y="222" class="sg" font-size="23" font-weight="700" fill="#ECF2EE">1,436</text>
+<text x="110" y="222" class="sg" font-size="23" font-weight="700" fill="#ECF2EE">1,440</text>
 <text x="111" y="244" class="mono" font-size="13" fill="#8A9792">PRs</text></g><g class="up" style="animation-delay:0.39s">
 <text x="196" y="222" class="sg" font-size="23" font-weight="700" fill="#ECF2EE">5</text>
 <text x="197" y="244" class="mono" font-size="13" fill="#8A9792">issues</text></g><g class="up" style="animation-delay:0.46s">
